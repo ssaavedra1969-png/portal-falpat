@@ -4,9 +4,20 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        bg: { DEFAULT: '#0a0a1a', card: 'rgba(255,255,255,0.04)', cardHover: 'rgba(255,255,255,0.07)' },
-        brand: { purple: '#6C3CE1', cyan: '#00D4FF' },
-        txt: { primary: '#F1F3F8', secondary: '#8E94A8', muted: '#5C6378' },
+        bg: {
+          DEFAULT: 'rgb(var(--bg) / <alpha-value>)',
+          card: 'rgba(var(--surface-solid), var(--surface-alpha))',
+          cardHover: 'rgba(var(--surface-solid), var(--surface-hover-alpha))',
+        },
+        brand: {
+          purple: 'rgb(var(--purple) / <alpha-value>)',
+          cyan: 'rgb(var(--cyan) / <alpha-value>)',
+        },
+        txt: {
+          primary: 'rgb(var(--text) / <alpha-value>)',
+          secondary: 'rgb(var(--text-sec) / <alpha-value>)',
+          muted: 'rgb(var(--text-muted) / <alpha-value>)',
+        },
       },
       fontFamily: {
         sans: ['Inter', 'system-ui', 'sans-serif'],
